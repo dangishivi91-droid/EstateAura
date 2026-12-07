@@ -1,0 +1,9 @@
+{
+  "appId": "com.estateaura.app",
+  "appName": "EstateAura",
+  "webDir": "../frontend/dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}
